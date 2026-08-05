@@ -1,0 +1,47 @@
+.ai-hub-admin .ai-hub-providers-table th,
+.ai-hub-admin .ai-hub-providers-table td {
+	vertical-align: top;
+	padding: 8px 6px;
+}
+.ai-hub-admin .ai-hub-providers-table input[type="text"],
+.ai-hub-admin .ai-hub-providers-table input[type="url"],
+.ai-hub-admin .ai-hub-providers-table input[type="password"],
+.ai-hub-admin .ai-hub-providers-table textarea,
+.ai-hub-admin .ai-hub-providers-table select {
+	width: 100%;
+	max-width: 320px;
+}
+.ai-hub-admin .ai-hub-providers-table textarea {
+	height: 70px;
+}
+.ai-hub-admin .ai-hub-test-btn {
+	white-space: nowrap;
+}
+.ai-hub-test-result .ai-hub-test-output {
+	padding: 10px 12px;
+	border-radius: 4px;
+	font-family: monospace;
+	font-size: 12px;
+	background: #f0f0f1;
+	border-left: 4px solid #d63638;
+	word-break: break-word;
+}
+.ai-hub-test-result.success .ai-hub-test-output {
+	border-left-color: #00a32a;
+	background: #edfaef;
+}
+.ai-hub-test-result.error .ai-hub-test-output {
+	border-left-color: #d63638;
+	background: #fdf0f0;
+}
+.ai-hub-admin pre {
+	background: #f6f7f7;
+	padding: 12px;
+	border-radius: 4px;
+	overflow-x: auto;
+	font-size: 12px;
+	line-height: 1.5;
+}
+.ai-hub-admin h3 {
+	margin-top: 24px;
+}
